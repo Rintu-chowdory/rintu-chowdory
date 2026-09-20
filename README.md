@@ -20,6 +20,7 @@ Most of what I build ends up deployed on GitHub Pages or a VPS, usually within t
 
 | Project | What it is |
 | --- | --- |
+| [**RintuAI**](https://github.com/Rintu-chowdory/rintuai) | Personal AI agent stack — OpenAGI specialists on Render, orchestrated by n8n (auto-fix, triage, CI watchdog, squad orchestrator) |
 | [**OpenAGI Personal Edition**](https://github.com/Rintu-chowdory/OpenAGI) | Standalone agentic framework fork — decoupled from the AIOS kernel, runs against Groq/OpenAI-compatible APIs with a custom `openagi` CLI and 4 custom agents |
 | [**Dialing Innovations**](https://github.com/Rintu-chowdory/dialing-innovations) | Glassmorphic call-center dashboard with a FastAPI + SQLite backend and live/demo data switching → [live demo](https://rintu-chowdory.github.io/dialing-innovations/) |
 | [**Wolkenschau**](https://github.com/Rintu-chowdory/wolkenschau) | ☁️ Glassmorphic weather dashboard — dynamic weather themes, hourly charts, sun-path arc, city search. No API key, powered by Open-Meteo → [live demo](https://rintu-chowdory.github.io/wolkenschau/) |
