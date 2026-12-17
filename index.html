@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Rintu Chowdory — builder from Baesweiler, Germany. Agentic frameworks, dashboards and live apps." />
-  <title>Rintu Chowdory · Builder</title>
+  <meta name="description" content="Rintu Chowdory — independent builder working on full-stack apps, DevOps workflows and local-first AI." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Rintu Chowdory · Builder & Developer</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -18,7 +19,7 @@
       padding: 24px;
     }
     .card {
-      max-width: 520px;
+      max-width: 600px;
       width: 100%;
       background: rgba(255, 255, 255, 0.09);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -30,47 +31,47 @@
       text-align: center;
     }
     .avatar {
-      width: 64px; height: 64px;
-      margin: 0 auto 18px;
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.14);
+      width: 64px; height: 64px; margin: 0 auto 18px;
+      border-radius: 18px; background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.22);
       display: flex; align-items: center; justify-content: center;
       font-size: 1.6rem;
     }
-    h1 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; }
-    .tag { opacity: 0.75; margin: 10px 0 26px; font-size: 0.95rem; }
+    h1 { font-size: clamp(1.6rem, 5vw, 2rem); font-weight: 800; letter-spacing: -0.02em; }
+    .tag { opacity: 0.78; margin: 10px 0 10px; font-size: 0.98rem; }
+    .intro { color: rgba(255,255,255,.7); line-height: 1.6; margin: 0 auto 26px; max-width: 440px; font-size: .9rem; }
     .links { display: flex; flex-direction: column; gap: 10px; }
     a {
-      display: flex; align-items: center; justify-content: space-between;
-      text-decoration: none;
-      color: #fff;
-      font-weight: 600;
-      font-size: 0.95rem;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 14px;
-      padding: 14px 18px;
-      transition: all 0.2s ease;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      text-decoration: none; color: #fff; font-weight: 600; font-size: .94rem;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px; padding: 14px 18px; text-align: left;
+      transition: background .2s ease, transform .2s ease;
     }
     a:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-2px); }
-    .sub { opacity: 0.6; font-size: 0.78rem; font-weight: 500; }
-    footer { margin-top: 26px; font-size: 0.75rem; opacity: 0.5; }
+    .sub { opacity: .62; font-size: .76rem; font-weight: 500; white-space: nowrap; }
+    footer { margin-top: 26px; font-size: .75rem; opacity: .5; }
+    @media (max-width: 420px) { .card { padding: 30px 20px; } a { padding: 13px 14px; font-size: .88rem; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="avatar">◈</div>
+    <div class="avatar" aria-hidden="true">◈</div>
     <h1>Rintu Chowdory</h1>
-    <p class="tag">Builder · DevOps explorer · Baesweiler, Germany</p>
-    <nav class="links">
-      <a href="https://rintu-chowdory.github.io/wolkenschau/">☁️ Wolkenschau — weather dashboard <span class="sub">NEW</span></a>
-      <a href="https://github.com/Rintu-chowdory/OpenAGI">🤖 OpenAGI Personal Edition <span class="sub">standalone agents</span></a>
+    <p class="tag">Builder · Full-stack apps · DevOps · Local-first AI</p>
+    <p class="intro">I build practical web applications, automation workflows and privacy-conscious AI tools. Based in Germany, always learning and shipping.</p>
+    <nav class="links" aria-label="Featured projects">
+      <a href="https://github.com/Rintu-chowdory/lingosphere">🌐 LingoSphere <span class="sub">language learning</span></a>
+      <a href="https://github.com/Rintu-chowdory/local-rag">🔒 Local RAG <span class="sub">private document AI</span></a>
+      <a href="https://rintu-chowdory.github.io/wolkenschau/">☁️ Wolkenschau <span class="sub">live weather app</span></a>
       <a href="https://rintu-chowdory.github.io/dialing-innovations/">📞 Dialing Innovations <span class="sub">call-center dashboard</span></a>
-      <a href="https://rintu-chowdory.github.io/killercoda.com/">⌨️ Killercoda Hub <span class="sub">playgrounds</span></a>
-      <a href="https://github.com/Rintu-chowdory">🐙 All my repos <span class="sub">github</span></a>
+      <a href="https://github.com/Rintu-chowdory/behoerdenhelfer">🇩🇪 Behördenhelfer <span class="sub">bureaucracy assistant</span></a>
+      <a href="https://github.com/Rintu-chowdory/OpenAGI">🤖 OpenAGI Personal Edition <span class="sub">agent framework</span></a>
+      <a href="https://rintu-chowdory.github.io/DevopsWorksflow/">⚙️ DevOps Workflow <span class="sub">CI/CD portfolio</span></a>
+      <a href="https://github.com/Rintu-chowdory">🐙 All repositories <span class="sub">GitHub</span></a>
     </nav>
-    <footer>rintu-chowdory.github.io · built with vanilla HTML/CSS</footer>
+    <footer>rintu-chowdory.github.io · HTML & CSS</footer>
   </main>
 </body>
 </html>
