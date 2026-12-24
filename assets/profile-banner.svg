@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".52" stop-color="#101b3b"/><stop offset="1" stop-color="#24113d"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+  <linearGradient id="txt" x1="0" x2="1"><stop stop-color="#f8fafc"/><stop offset=".58" stop-color="#93c5fd"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+</defs>
+<rect width="1600" height="420" fill="url(#bg)"/>
+<circle cx="1250" cy="170" r="330" fill="url(#glow)"/>
+<g fill="#fff" opacity=".8">
+<circle cx="110" cy="65" r="2"/><circle cx="250" cy="330" r="1.5"/><circle cx="420" cy="80" r="1.8"/><circle cx="650" cy="340" r="1.3"/><circle cx="890" cy="65" r="1.5"/><circle cx="1050" cy="300" r="2"/><circle cx="1450" cy="70" r="1.8"/><circle cx="1510" cy="330" r="1.4"/><circle cx="1320" cy="350" r="1.5"/><circle cx="770" cy="170" r="1.2"/>
+</g>
+<g fill="none" stroke="#60a5fa" opacity=".22"><ellipse cx="1280" cy="210" rx="230" ry="78" transform="rotate(-24 1280 210)" stroke-width="2"/><ellipse cx="1280" cy="210" rx="300" ry="108" transform="rotate(-24 1280 210)" stroke-width="1"/></g>
+<circle cx="1280" cy="210" r="58" fill="#172554" stroke="#93c5fd" stroke-width="2"/>
+<path d="M1240 190 Q1280 145 1320 190 Q1290 220 1320 238 Q1270 270 1240 230Z" fill="#3b82f6" opacity=".45"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="100" y="160" fill="#93c5fd" font-size="22" letter-spacing="7">HELLO, WORLD — I'M</text>
+<text x="96" y="238" fill="url(#txt)" font-size="68" font-weight="700" letter-spacing="2">RINTU CHOWDORY</text>
+<text x="102" y="292" fill="#e2e8f0" font-size="25" letter-spacing="4">DEVOPS • CLOUD • LINUX • LOCAL AI</text>
+<text x="102" y="350" fill="#94a3b8" font-size="18">Building practical tools. Learning every day. Shipping with purpose.</text>
+</g>
+<path d="M100 380 H720" stroke="#60a5fa" stroke-width="2" opacity=".55"/>
+</svg>
